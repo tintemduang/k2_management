@@ -1,0 +1,100 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-09-26 16:24:52.436822",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_test_connection",
+  "column_break_nfnm",
+  "test_ip_server",
+  "test_database",
+  "btn_test_connection",
+  "column_break_wlvn",
+  "result_connection",
+  "column_break_hixm",
+  "test_profile_connection",
+  "section_profile_connection",
+  "table_profile_connection"
+ ],
+ "fields": [
+  {
+   "fieldname": "btn_test_connection",
+   "fieldtype": "Button",
+   "label": "Test Connection"
+  },
+  {
+   "fieldname": "result_connection",
+   "fieldtype": "Small Text",
+   "label": "Result Connection"
+  },
+  {
+   "fieldname": "section_test_connection",
+   "fieldtype": "Section Break",
+   "label": "Test Connection"
+  },
+  {
+   "fieldname": "column_break_wlvn",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_hixm",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_nfnm",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_profile_connection",
+   "fieldtype": "Section Break",
+   "label": "Profile Connection"
+  },
+  {
+   "fieldname": "table_profile_connection",
+   "fieldtype": "Table",
+   "options": "K2 Profile Connection"
+  },
+  {
+   "fieldname": "test_ip_server",
+   "fieldtype": "Data",
+   "label": "IP Server"
+  },
+  {
+   "fieldname": "test_database",
+   "fieldtype": "Data",
+   "label": "Database"
+  },
+  {
+   "fieldname": "test_profile_connection",
+   "fieldtype": "Link",
+   "label": "Profile Connection",
+   "options": "K2 Profile Connection"
+  }
+ ],
+ "grid_page_length": 50,
+ "hide_toolbar": 1,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2025-09-26 16:42:37.478400",
+ "modified_by": "Administrator",
+ "module": "K2 Management",
+ "name": "K2 Database Configuration",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

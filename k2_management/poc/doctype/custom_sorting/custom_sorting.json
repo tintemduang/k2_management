@@ -1,0 +1,83 @@
+{
+ "actions": [],
+ "allow_copy": 1,
+ "allow_rename": 1,
+ "autoname": "prompt",
+ "creation": "2025-10-29 10:54:58.259318",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_ssod",
+  "col_standard",
+  "fruit",
+  "user",
+  "col_filter",
+  "source_of_customer",
+  "column_break_agrv"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_ssod",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "col_standard",
+   "fieldtype": "Column Break",
+   "label": "Standard"
+  },
+  {
+   "fieldname": "fruit",
+   "fieldtype": "Link",
+   "label": "Fruit",
+   "options": "Fruit"
+  },
+  {
+   "fieldname": "col_filter",
+   "fieldtype": "Column Break",
+   "hidden": 1,
+   "label": "Filter"
+  },
+  {
+   "fieldname": "column_break_agrv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "source_of_customer",
+   "fieldtype": "Link",
+   "label": "Source of Customer",
+   "options": "Source of Customer"
+  },
+  {
+   "fieldname": "user",
+   "fieldtype": "Link",
+   "label": "User",
+   "options": "User"
+  }
+ ],
+ "grid_page_length": 50,
+ "hide_toolbar": 1,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2025-11-05 10:34:29.539478",
+ "modified_by": "Administrator",
+ "module": "POC",
+ "name": "Custom Sorting",
+ "naming_rule": "Set by user",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

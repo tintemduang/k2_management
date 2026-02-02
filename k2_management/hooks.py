@@ -28,6 +28,16 @@ app_license = "mit"
 # app_include_css = "/assets/k2_management/css/k2_management.css"
 # app_include_js = "/assets/k2_management/js/k2_management.js"
 
+app_include_css = [
+    # "/assets/k2_management/css/bootstrap-datepicker.min.css",
+]
+
+app_include_js = [
+    # "/assets/k2_management/js/bootstrap-datepicker.min.js",
+    # "/assets/k2_management/js/bootstrap-datepicker-thai.js",
+    # "/assets/k2_management/js/buddhist_datepicker.js",
+]
+
 # include js, css files in header of web template
 # web_include_css = "/assets/k2_management/css/k2_management.css"
 # web_include_js = "/assets/k2_management/js/k2_management.js"
@@ -47,6 +57,7 @@ app_license = "mit"
 # doctype_list_js = {"doctype" : "public/js/doctype_list.js"}
 # doctype_tree_js = {"doctype" : "public/js/doctype_tree.js"}
 # doctype_calendar_js = {"doctype" : "public/js/doctype_calendar.js"}
+
 
 # Svg Icons
 # ------------------

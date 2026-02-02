@@ -1,0 +1,148 @@
+{
+ "actions": [],
+ "allow_copy": 1,
+ "autoname": "autoincrement",
+ "creation": "2025-10-17 14:26:01.713572",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_1",
+  "column_1",
+  "date_of_vehicle_possession",
+  "btn_convert_date",
+  "column_2",
+  "date_of_vehicle_possession_2",
+  "column_3",
+  "date_of_vehicle_possession_3",
+  "column_break_vfra",
+  "thai_date_html",
+  "date_custom_script_section",
+  "column_4",
+  "date_of_vehicle_possession_4",
+  "column_5",
+  "date_of_vehicle_possession_5",
+  "column_break_afgc",
+  "column_break_kfjy",
+  "real_date"
+ ],
+ "fields": [
+  {
+   "collapsible": 1,
+   "collapsible_depends_on": "eval:true",
+   "fieldname": "section_1",
+   "fieldtype": "Section Break",
+   "label": "POC Date Field (Adapt)"
+  },
+  {
+   "fieldname": "date_of_vehicle_possession",
+   "fieldtype": "Date",
+   "label": "\u0e27\u0e31\u0e19\u0e17\u0e35\u0e48\u0e04\u0e23\u0e2d\u0e1a\u0e04\u0e23\u0e2d\u0e07\u0e23\u0e16"
+  },
+  {
+   "fieldname": "date_of_vehicle_possession_2",
+   "fieldtype": "Date",
+   "label": "\u0e27\u0e31\u0e19\u0e17\u0e35\u0e48\u0e04\u0e23\u0e2d\u0e1a\u0e04\u0e23\u0e2d\u0e07\u0e23\u0e16"
+  },
+  {
+   "fieldname": "btn_convert_date",
+   "fieldtype": "Button",
+   "label": "\u0e41\u0e1b\u0e25\u0e07\u0e1b\u0e35 \u0e1e.\u0e28."
+  },
+  {
+   "fieldname": "column_1",
+   "fieldtype": "Column Break",
+   "label": "Standard"
+  },
+  {
+   "fieldname": "column_2",
+   "fieldtype": "Column Break",
+   "label": "Default Calendar AD+543"
+  },
+  {
+   "fieldname": "date_of_vehicle_possession_3",
+   "fieldtype": "Date",
+   "label": "\u0e27\u0e31\u0e19\u0e17\u0e35\u0e48\u0e04\u0e23\u0e2d\u0e1a\u0e04\u0e23\u0e2d\u0e07\u0e23\u0e16"
+  },
+  {
+   "fieldname": "column_3",
+   "fieldtype": "Column Break",
+   "label": "Convert Value AD+543"
+  },
+  {
+   "fieldname": "column_4",
+   "fieldtype": "Column Break",
+   "label": "Custom HTML"
+  },
+  {
+   "fieldname": "date_of_vehicle_possession_4",
+   "fieldtype": "HTML",
+   "label": "date_of_vehicle_possession"
+  },
+  {
+   "fieldname": "column_5",
+   "fieldtype": "Column Break",
+   "label": "Library Pickadate"
+  },
+  {
+   "fieldname": "date_of_vehicle_possession_5",
+   "fieldtype": "HTML",
+   "label": "\u0e27\u0e31\u0e19\u0e17\u0e35\u0e48\u0e04\u0e23\u0e2d\u0e1a\u0e04\u0e23\u0e2d\u0e07\u0e23\u0e16"
+  },
+  {
+   "collapsible": 1,
+   "collapsible_depends_on": "eval:true",
+   "fieldname": "date_custom_script_section",
+   "fieldtype": "Section Break",
+   "label": "Date (Custom Script)"
+  },
+  {
+   "fieldname": "column_break_kfjy",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_afgc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_vfra",
+   "fieldtype": "Column Break",
+   "label": "Script From P'Sak"
+  },
+  {
+   "fieldname": "real_date",
+   "fieldtype": "Date",
+   "label": "Real Date"
+  },
+  {
+   "fieldname": "thai_date_html",
+   "fieldtype": "HTML",
+   "label": "Thai Date"
+  }
+ ],
+ "grid_page_length": 50,
+ "hide_toolbar": 1,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-01-09 11:55:35.417315",
+ "modified_by": "Administrator",
+ "module": "POC",
+ "name": "Custom Control",
+ "naming_rule": "Autoincrement",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
